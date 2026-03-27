@@ -1,16 +1,1 @@
-{
-  "name": "sts2-mcp-server",
-  "version": "0.4.20",
-  "private": true,
-  "description": "Local MCP server for the Slay the Spire 2 bridge mod.",
-  "license": "MIT",
-  "type": "commonjs",
-  "engines": {
-    "node": ">=22"
-  },
-  "scripts": {
-    "start": "node index.js",
-    "smoke:test": "node smoke-test.js",
-    "autoslay:run": "node autoslay-runner.js"
-  }
-}
+{"name": "@iflow-mcp/yidhar-sts2-mcp", "version": "0.4.20", "description": "Local MCP server for the Slay the Spire 2 bridge mod.", "license": "MIT", "type": "commonjs", "engines": {"node": ">=22"}, "bin": {"iflow-mcp-yidhar-sts2-mcp": "./index.js"}, "scripts": {"start": "node index.js", "smoke:test": "node smoke-test.js", "autoslay:run": "node autoslay-runner.js"}}
